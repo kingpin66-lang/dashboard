@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdn.datatables.net/2.3.7/css/dataTables.dataTables.min.css">
+
+
+    </style>
+</head>
+
+<body class="bg-gray-300 flex ">
+    <header class="h-screen w-[300px] bg-slate-600 p-10">
+        <ul class="py-5 text-2xl text-gray-800 font-thin line-clamp-5">
+            <li class="hover:text-fuchsia-950 py-5 text-3xl font-medium text-gray-500 mt-4"><a
+                    href="dashboard.html">DASHBOARD</a></li>
+            <li class="hover:text-fuchsia-950 mt-2"><a href="category.html">CATEGORY</a></li>
+            <li class="hover:text-fuchsia-950"><a href="products.html">PRODUCTS</a></li>
+            <li class="hover:text-fuchsia-950"><a href="order.html">ORDER</a></li>
+
+        </ul>
+    </header>
+    <section class="mx-auto w-[1200px]">
+        <section class="justify-items-center">
+            <h1 class="my-7 py-5 text-3xl font-medium text-gray-500">ORDERS</h1>
+        </section>
+        <section class="border p-5 content-center items-center border-gray-700 shadow-xl rounded-xl">
+            <div class="flex justify-around gap-5">
+                <h1 class="font-medium  text-gray-700">ORDER LIST </h1>
+
+            </div>
+        </section>
+
+        <table id="myTable">
+            <thead>
+                <tr>
+                    <th>Name of product</th>
+                    <th>Quantity</th>
+                    <th>Cost</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>ASUS ROG Gaming Laptop</td>
+                    <td>2</td>
+                    <td>2000</td>
+                    <td>4000</td>
+                </tr>
+                <tr>
+                    <td>Airpods</td>
+                    <td>1</td>
+                    <td>200</td>
+                    <td>400</td>
+                </tr>
+                <tr>
+                    <td>Apple watch ultra</td>
+                    <td>7</td>
+                    <td>2000</td>
+                    <td>4000</td>
+                </tr>
+                <tr>
+                    <td>Earbuds</td>
+                    <td>10</td>
+                    <td>2000</td>
+                    <td>20000</td>
+                </tr>
+                <tr>
+                    <td>Camera</td>
+                    <td>2</td>
+                    <td>20000</td>
+                    <td>40000</td>
+                </tr>
+                <tr>
+                    <td>Dell </td>
+                    <td>2</td>
+                    <td>200000</td>
+                    <td>400000</td>
+                </tr>
+                <tr>
+                    <td>CG Induction</td>
+                    <td>2</td>
+                    <td>6500</td>
+                    <td>7000</td>
+                </tr>
+
+            </tbody>
+        </table>
+        <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+        <script src="https://cdn.datatables.net/2.3.7/js/dataTables.min.js"></script>
+        <script>
+            let table = new DataTable('#myTable');
+        </script>
+    </section>
+</body>
+
+</html>
